@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   BookBrain AI — Global Styles
+   Premium dark theme with glassmorphism and micro-animations
+   ============================================================ */
+
+@layer base {
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Custom scrollbar for dark theme */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0f0f23;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #4338ca;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #6366f1;
+  }
+
+  /* Selection color */
+  ::selection {
+    background: rgba(99, 102, 241, 0.3);
+    color: #e0e0ff;
+  }
+}
+
+@layer components {
+  /* Glassmorphism card */
+  .glass-card {
+    @apply bg-surface-card/80 backdrop-blur-md border border-surface-border/50
+           rounded-2xl shadow-xl shadow-black/20;
+  }
+
+  /* Glowing border effect on hover */
+  .glow-border {
+    @apply relative overflow-hidden;
+    transition: box-shadow 0.3s ease;
+  }
+
+  .glow-border:hover {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.3),
+                0 0 40px rgba(99, 102, 241, 0.1);
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r
+           from-brand-400 via-accent-cyan to-accent-emerald;
+  }
+
+  /* Shimmer loading skeleton */
+  .skeleton {
+    @apply bg-gradient-to-r from-surface-card via-surface-hover to-surface-card
+           bg-[length:200%_100%] animate-shimmer rounded-lg;
+  }
+
+  /* Star rating display */
+  .star-filled {
+    @apply text-accent-amber;
+  }
+
+  .star-empty {
+    @apply text-gray-600;
+  }
+
+  /* Chat message bubbles */
+  .chat-bubble-user {
+    @apply bg-brand-600/30 border border-brand-500/30 rounded-2xl rounded-br-md;
+  }
+
+  .chat-bubble-ai {
+    @apply bg-surface-card border border-surface-border rounded-2xl rounded-bl-md;
+  }
+
+  /* Animated gradient background */
+  .animated-gradient-bg {
+    background: linear-gradient(
+      135deg,
+      #0f0f23 0%,
+      #1a1a2e 25%,
+      #16213e 50%,
+      #1a1a2e 75%,
+      #0f0f23 100%
+    );
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+  }
+
+  @keyframes gradientShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+
+  /* Badge styles */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-positive {
+    @apply bg-emerald-500/20 text-emerald-400 border border-emerald-500/30;
+  }
+
+  .badge-negative {
+    @apply bg-rose-500/20 text-rose-400 border border-rose-500/30;
+  }
+
+  .badge-neutral {
+    @apply bg-gray-500/20 text-gray-400 border border-gray-500/30;
+  }
+
+  .badge-category {
+    @apply bg-brand-500/20 text-brand-300 border border-brand-500/30;
+  }
+}
+
+@layer utilities {
+  /* Hover lift effect */
+  .hover-lift {
+    @apply transition-all duration-300;
+  }
+  .hover-lift:hover {
+    @apply -translate-y-1;
+  }
+}
