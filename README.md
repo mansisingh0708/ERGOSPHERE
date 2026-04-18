@@ -19,16 +19,17 @@ A full-stack web application that scrapes books from the web, stores them in a d
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard Main](screenshots/dashboard.png)
+![Dashboard Stats](screenshots/image.png)
 
 ### Book Detail Page
-![Book Detail](screenshots/book_detail.png)
+![Book Detail 1](screenshots/image%20copy.png)
+![Book Detail 2](screenshots/image%20copy%202.png)
+![Book Detail 3](screenshots/image%20copy%203.png)
 
 ### Q&A Chat Interface
-![QA Interface](screenshots/qa_interface.png)
+![QA Interface](screenshots/image%20copy%204.png)
 
-### Mobile View
-![Mobile](screenshots/mobile_view.png)
 
 ---
 
